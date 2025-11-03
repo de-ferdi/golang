@@ -1,5 +1,11 @@
 package main
+
 import "fmt"
+
 func main() {
-    fmt.Println("Halo Dunia dari Go!")
+	//kelompok := []string{"Alice", "Bob", "Charlie"}
+	for _, i := range "kelompok" {
+		fmt.Println(string(i))
+	}
+
 }
